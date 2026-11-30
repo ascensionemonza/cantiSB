@@ -180,8 +180,11 @@
 {"id": "160", "tipo_file": "", "file": "spartiti/160 - Magnificat.pdf"},
 {"id": "161", "tipo_file": "", "file": "spartiti/161 - Mani.pdf"},
 {"id": "162", "tipo_file": "", "file": "spartiti/162 - Messaggio ai giovani.pdf"},
-{"id": "163", "tipo_file": "", "file": "spartiti/163 - Mi hai tenuto per mano (completo).pdf"},
+{"id": "163", "tipo_file": "", "file": "spartiti/163 - Mi hai tenuto per mano.pdf"},
+{"id": "163", "tipo_file": "spartito (old)", "file": "spartiti/163 - Mi hai tenuto per mano (completo).pdf"},
 {"id": "163", "tipo_file": "accordi", "file": "spartiti/163 - Mi hai tenuto per mano - accordi.pdf"},
+
+
 {"id": "164", "tipo_file": "", "file": "spartiti/164 - Mira il tuo popolo.pdf"},
 {"id": "165", "tipo_file": "", "file": "spartiti/165 - Mistero della cena.pdf"},
 {"id": "166", "tipo_file": "", "file": "spartiti/166 - Nei cieli un grido risuonò.pdf"},
