@@ -252,9 +252,23 @@ console.log("primo id =", elenco.spartiti[0].id);
         ).innerHTML =
             pulsanti.join("");
 
+        document.getElementById(
+            "formati"
+        ).insertAdjacentHTML(
+            "beforeend",
+            `
+            <a
+                href="#"
+                id="apriFullscreen"
+                title="Apri documento">
+                🔍
+            </a>
+            `
+        );
+
         document
             .querySelectorAll(
-                "#formati a"
+                "#formati a[data-formato]"
             )
             .forEach(btn =>
             {
@@ -273,6 +287,72 @@ console.log("primo id =", elenco.spartiti[0].id);
                     }
                 );
             });
+
+        document
+            .getElementById(
+                "apriFullscreen"
+            )
+            .addEventListener(
+                "click",
+                e =>
+                {
+                    e.preventDefault();
+
+                    const file =
+                        documentoAttivo.file;
+
+                    const percorso =
+                        new URL(
+                            file,
+                            window.location.href
+                        ).href;
+
+                    const img =
+                        /\.(jpg|jpeg|png|webp)$/i
+                        .test(file);
+
+                    const w =
+                        window.open(
+                            "",
+                            "_blank"
+                        );
+
+                    w.document.write(`
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Visualizzazione</title>
+<style>
+html,body{
+    margin:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:black;
+}
+iframe,
+img{
+    width:100%;
+    height:100%;
+    border:none;
+    object-fit:contain;
+}
+</style>
+</head>
+<body>
+${
+img
+? `<img src="${percorso}">`
+: `<iframe src="/cantiSB/pdfjs/web/viewer.html?file=${encodeURIComponent(percorso)}"></iframe>`
+}
+</body>
+</html>
+                    `);
+
+                    w.document.close();
+                }
+            );
 
         const pdf =
             documentoAttivo.file;
