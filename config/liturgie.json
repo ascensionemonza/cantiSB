@@ -1,4 +1,4 @@
-{"data": "29 novembre 2026 ore 10:00", "liturgie": [
+{"data": "6 dicembre 2026 ore 10:00", "liturgie": [
 {"momento":"Processione", "canto": null, "titolo": null},
 {"momento":"Inizio", "canto": "38", "titolo": "Camminiamo incontro al Signore"},
 {"momento":"Aspersione", "canto": null, "titolo": null},
@@ -12,17 +12,17 @@
 {"momento":"Cresime (3)", "canto": null, "titolo": null},
 {"momento":"Cresime (4)", "canto": null, "titolo": null},
 {"momento":"Consegna Vangelo", "canto": null, "titolo": null},
-{"momento":"Offertorio", "canto": "220", "titolo": "Salmo 8"},
+{"momento":"Offertorio", "canto": "A13", "titolo": "Jesu, rex admirabilis"},
 {"momento":"Santo", "canto": "223 quater", "titolo": "Zappalà"},
 {"momento":"Dopo la Consacrazione", "canto": "45 bis", "titolo": "Annunciamo…"},
 {"momento":"Dossologia", "canto": "80 ter", "titolo": "1 amen"},
 {"momento":"Consegna Padre Nostro", "canto": null, "titolo": null},
 {"momento":"Agnello di Dio", "canto": "8 ter", "titolo": "Frisina"},
-{"momento":"Comunione", "canto": "236", "titolo": "Signore nostra forza"},
+{"momento":"Comunione", "canto": "136", "titolo": "Io vedo la tua luce"},
 {"momento":"Comunione (2)", "canto": null, "titolo": null},
 {"momento":"Comunione (3)", "canto": null, "titolo": null},
 {"momento":"Ringraziamento", "canto": null, "titolo": null},
 {"momento":"Adorazione", "canto": null, "titolo": null},
-{"momento":"Fine", "canto": "177", "titolo": "Nulla è impossibile a Dio"},
+{"momento":"Fine", "canto": "163", "titolo": "Mi hai tenuto per mano"},
 {"momento":"Finale (2)", "canto": null, "titolo": null}
 ]}
