@@ -1,11 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <style>
-body { font-family: Arial, Helvetica, sans-serif }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+/* --- BOTTONI DELLE VOCI --- */
+
+.voceBox {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+
+.voceBox a {
+    display: block;
+    padding: 10px 6px;
+    text-align: center;
+    font-style: italic;
+    color: #00b300; /* rosso scuro */
+    border: 2px solid #00b300;
+    text-decoration: none;
+    border-radius: 112px; /* molto arrotondato */
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.voceBox a:hover {
+    background-color: #BF8F00; /* verde */
+    color: white;
+}
+.voceBox a.attivo {
+    color: black;
+    font-style: normal;
+    border: 2px solid #BF8F00;
+}  
+/* --- SEZIONI DELLE VOCI --- */
+
+.voce {
+    display: none; /* tutte nascoste di default */
+    margin-top: 30px;
+}
+
+.voce h2 {
+    margin-bottom: 10px;
+}
+
+.testo-voce {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.nero { color: black; }
+.verde { color: #00b300; font-style: italic; }
+
 </style>
+
+</head>
+<body>
 
 <h2>
 A14. Cantico di Natale
 </h2>
+<!-- BOTTONI DELLE 4 VOCI -->
+<div class="voceBox">
+    <a data-voce="soprani" onclick="selezionaVoce('soprani')">Soprani</a>
+    <a data-voce="contralti" onclick="selezionaVoce('contralti')">Contralti</a>
+    <a data-voce="tenori" onclick="selezionaVoce('tenori')">Tenori</a>
+    <a data-voce="bassi" onclick="selezionaVoce('bassi')">Bassi</a>
+</div>
+
+
+
+<!-- FEMMINE -->
+<div id="femmine" class="voce">
+
 
 <ol>
 <li>
@@ -16,6 +93,92 @@ A14. Cantico di Natale
     Alla gente che è amata dal Signore 
     <br>
     dicono che la pace regnerà. 
+    <br>
+    Il bimbo Gesù è nato qui per noi 
+    <br>
+    è il figlio di Dio, è il nostro salvator.
+    <br>
+</li>
+<br>
+<b>
+    Oh notte che risplende del suo amore! 
+    <br>
+    Sia gloria a Dio nel canto degli angeli suoi! 
+    <br>
+    Stanotte tra noi discenda la pace da lui.
+    <br>
+</b>
+    <br>
+
+<li><span class="verde">
+    Una stella che risplende su nel cielo,
+    <br>
+    luce per noi, ci indica la via.
+    <br>
+    Alla gente che è in cerca di un pastore
+    <br>
+    mostra che là un prodigio troverà.</span>
+    <br>
+    Un bimbo dorme in braccio alla sua mamma:
+    <br>
+    è il figlio di Dio, andiamo ad adorar.
+    <br>
+</li>
+
+    <br>
+<b>
+    Oh notte che risplende del suo amore! 
+    <br>
+    Sia gloria a Dio nel canto degli angeli suoi! 
+    <br>
+    Stanotte tra noi discenda la pace da lui.
+    <br>
+</b>
+    <br>
+
+<li>
+    Che sia gloria a Dio nell’alto del suo cielo,
+    <br>
+    Pace per noi sulla terra regnerà.
+    <br>
+    A Betlemme è in una mangiatoia
+    <br>
+    il Cristo che andiamo ad adorar.
+    <br>
+    È solo un bimbo in braccio ad una donna
+    <br>
+    è il figlio di Dio, ci riempie di stupor! 
+    <br>
+</li>
+
+    <br>
+<b>
+    Oh notte che risplende del suo amore! 
+    <br>
+    Sia gloria a Dio nel canto degli angeli suoi! 
+    <br>
+    Stanotte tra noi discenda la pace da lui.
+</b>
+
+</ol>
+</div>
+
+
+
+
+<!-- MASCHI -->
+<div id="maschi" class="voce">
+
+
+<ol>
+<li><span class="verde">
+    Parlano a noi quegli angeli nel cielo 
+    <br>
+    dicono che non dobbiamo temer.  
+    <br>
+    Alla gente che è amata dal Signore 
+    <br>
+    dicono che la pace regnerà.</span>
     <br>
     Il bimbo Gesù è nato qui per noi 
     <br>
@@ -44,7 +207,7 @@ A14. Cantico di Natale
     <br>
     Un bimbo dorme in braccio alla sua mamma:
     <br>
-    è il figlio di Dio, andiamo ad adorar(e).
+    è il figlio di Dio, andiamo ad adorar.
     <br>
 </li>
 
@@ -59,18 +222,18 @@ A14. Cantico di Natale
 </b>
     <br>
 
-<li>
+<li><span class="verde">
     Che sia gloria a Dio nell’alto del suo cielo,
     <br>
     Pace per noi sulla terra regnerà.
     <br>
     A Betlemme è in una mangiatoia
     <br>
-    il Cristo che andiamo ad adorar.
+    il Cristo che andiamo ad adorar.</span>
     <br>
     È solo un bimbo in braccio ad una donna
     <br>
-    è il figlio di Dio, ci riempie di stupor(e)! 
+    è il figlio di Dio, ci riempie di stupor! 
     <br>
 </li>
 
@@ -86,4 +249,51 @@ A14. Cantico di Natale
 
 
 </ol>
+</div>
 
+
+<script>
+function mostraVoce(voce) {
+
+    // Alias: queste voci mostrano sempre "altri"
+    const alias = {
+        soprani: "femmine",
+        contralti: "femmine",
+        tenori: "maschi",
+        bassi: "maschi"
+    };
+
+    const voceReale = alias[voce] || voce;
+
+    // Nascondi tutte le sezioni
+    document.querySelectorAll('.voce').forEach(v => v.style.display = 'none');
+
+    // Mostra quella selezionata
+    const target = document.getElementById(voceReale);
+    if (target) target.style.display = 'block';
+
+    // Evidenziazione bottoni
+    document.querySelectorAll(".voceBox a").forEach(btn => {
+        btn.classList.remove("attivo");
+    });
+
+    // Evidenzia il bottone cliccato
+    const btnAttivo = document.querySelector(
+        `.voceBox a[data-voce="${voce}"]`
+    );
+    if (btnAttivo) btnAttivo.classList.add("attivo");
+}
+
+function selezionaVoce(voce) {
+    localStorage.setItem('vocePreferita', voce);
+    mostraVoce(voce);
+}
+
+window.onload = function() {
+    let voceSalvata = localStorage.getItem('vocePreferita');
+    if (voceSalvata) mostraVoce(voceSalvata);
+};
+</script>
+
+</body>
+</html>
