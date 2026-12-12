@@ -39,6 +39,8 @@
 { "id": "108", "voce": "bassi", "titolo": "audio/Gioia annunciam - bassi.mp3" },
 { "id": "108", "voce": "soprani", "titolo": "audio/Gioia annunciam - soprani.mp3" },
 { "id": "108", "voce": "tenori", "titolo": "audio/Gioia annunciam - tenori.mp3" },
+{ "id": "108", "voce": "contralti (eng)", "titolo": "audio/Joy to the world - Contralti.mp3" },
+{ "id": "108", "voce": "soprani e bassi (eng)", "titolo": "audio/Joy to the world - Soprani e Bassi .m4a" },
 { "id": "109", "voce": "bassi", "titolo": "audio/Giovane donna - bassi.m4a" },
 { "id": "109", "voce": "tenori", "titolo": "audio/Giovane donna - tenori.m4a" },
 { "id": "110", "voce": "contralti", "titolo": "audio/Gli angeli delle campagne - contralti.m4a" },
@@ -54,6 +56,9 @@
 { "id": "129", "voce": "uomini", "titolo": "audio/In notte placida - uomini.m4a" },
 { "id": "136BIS", "voce": "contralti", "titolo": "audio/Joy to the world - Contralti.mp3" },
 { "id": "136BIS", "voce": "soprani e bassi", "titolo": "audio/Joy to the world - Soprani e Bassi .m4a" },
+{ "id": "136BIS", "voce": "bassi (ita)", "titolo": "audio/Gioia annunciam - bassi.mp3" },
+{ "id": "136BIS", "voce": "soprani (ita)", "titolo": "audio/Gioia annunciam - soprani.mp3" },
+{ "id": "136BIS", "voce": "tenori (ita)", "titolo": "audio/Gioia annunciam - tenori.mp3" },
 { "id": "A04", "voce": "contralti", "titolo": "audio/La mia anima canta - contralti.m4a" },
 { "id": "142", "voce": "contralti", "titolo": "audio/La tenda - contralti.mp3" },
 { "id": "A01", "voce": "contralti", "titolo": "audio/La via per il Cielo - contralti.m4a" },
@@ -137,6 +142,11 @@
 { "id": "A11", "voce": "tenori (strofa)", "titolo": "audio/Laudato sii strofa tenori.m4a"},
 { "id": "A11", "voce": "tenori (rit.)", "titolo": "audio/Laudato sii ritornello tenori.m4a"},
 { "id": "A11", "voce": "bassi (strofa)", "titolo": "audio/Laudato sii strofa bassi.m4a"},
-{ "id": "A11", "voce": "bassi (rit.)", "titolo": "audio/Laudato sii ritornello bassi.m4a"}
+{ "id": "A11", "voce": "bassi (rit.)", "titolo": "audio/Laudato sii ritornello bassi.m4a"},
+{ "id": "26", "voce": "contralti", "titolo": "audio/Astro del Ciel - contralti.m4a.mp4"},
+{ "id": "A14", "voce": "1a strofa", "titolo": "audio/Cantico di Natale - 1a strofa.m4a.mp4"},
+{ "id": "A14", "voce": "soprani (rit.)", "titolo": "audio/Cantico di Natale - ritornello.m4a.mp4"},
+{ "id": "A14", "voce": "contralti (rit.)", "titolo": "audio/Cantico di Natale - contralti - ritornello.m4a.mp4"},
+{ "id": "A14", "voce": "uomini (rit.)", "titolo": "audio/Cantico di Natale - uomini - ritornello.m4a.mp4"}
 
 ]}
