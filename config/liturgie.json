@@ -1,4 +1,4 @@
-{"data": "24 dicembre 2026 ore 18:00", "liturgie": [
+{"data": "25 dicembre 2026 ore 10:00", "liturgie": [
 {"momento":"Processione", "canto": null, "titolo": null},
 {"momento":"Inizio", "canto": "26", "titolo": "Astro del Ciel"},
 {"momento":"Aspersione", "canto": null, "titolo": null},
@@ -18,8 +18,8 @@
 {"momento":"Dossologia", "canto": "80 bis", "titolo": "3 amen"},
 {"momento":"Consegna Padre Nostro", "canto": null, "titolo": null},
 {"momento":"Agnello di Dio", "canto": "8 ter", "titolo": "Frisina"},
-{"momento":"Comunione", "canto": "A14", "titolo": "Cantico di Natale"},
-{"momento":"Comunione (2)", "canto": "129", "titolo": "In notte placida"},
+{"momento":"Comunione", "canto": "A15", "titolo": "L'alba di un giorno diverso"},
+{"momento":"Comunione (2)", "canto": "A14", "titolo": "Cantico di Natale"},
 {"momento":"Comunione (3)", "canto": null, "titolo": null},
 {"momento":"Ringraziamento", "canto": null, "titolo": null},
 {"momento":"Adorazione", "canto": null, "titolo": null},
